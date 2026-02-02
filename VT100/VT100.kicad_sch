@@ -2509,187 +2509,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Q_NPN_BCE"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Q_NPN_BCE"
-				(at 5.08 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "NPN transistor, base/collector/emitter"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "transistor NPN"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Q_NPN_BCE_0_1"
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "Q_NPN_BCE_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 5.715)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_Potentiometer"
 			(pin_names
 				(offset 1.016)
@@ -3530,6 +3349,250 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "NPN_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at -2.54 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NPN"
+				(at -2.54 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 63.5 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
+				(at 63.5 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Type" "GUMMELPOON"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=C 2=B 3=E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "simulation"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NPN_1_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -1.27) (xy 2.794 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -1.27) (xy 2.794 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NPN_1_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_emitter line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Simulation_SPICE:NPN"
 			(pin_numbers
 				(hide yes)
@@ -4135,6 +4198,12 @@
 		(uuid "24da0478-b03b-4c9e-9b08-1460a5365246")
 	)
 	(junction
+		(at 101.6 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27638905-d4f9-4d88-b02a-0aab03a8d9e0")
+	)
+	(junction
 		(at 67.31 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4211,12 +4280,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7bf562da-8472-48e4-a2e5-d77158784704")
-	)
-	(junction
-		(at 101.6 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87297163-197b-46d6-b605-57a83f751ab9")
 	)
 	(junction
 		(at 48.26 161.29)
@@ -6330,7 +6393,7 @@
 			)
 		)
 	)
-	(global_label "YOKE RED"
+	(global_label "BASE RED"
 		(shape input)
 		(at 271.78 116.84 0)
 		(fields_autoplaced yes)
@@ -6342,7 +6405,7 @@
 		)
 		(uuid "4b9b505c-d7c2-4109-b3e9-2fc3996daa07")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 284.2599 116.84 0)
+			(at 284.1389 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6352,7 +6415,7 @@
 			)
 		)
 	)
-	(global_label "YOKE BLUE"
+	(global_label "BASE BLUE"
 		(shape input)
 		(at 271.78 119.38 0)
 		(fields_autoplaced yes)
@@ -6364,7 +6427,7 @@
 		)
 		(uuid "788efcb9-2ac9-4b10-9885-73e11a1099c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 285.3485 119.38 0)
+			(at 285.2275 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6396,7 +6459,7 @@
 			)
 		)
 	)
-	(global_label "YOKE YELLOW"
+	(global_label "BASE YELLOW"
 		(shape input)
 		(at 271.78 106.68 0)
 		(fields_autoplaced yes)
@@ -6408,7 +6471,7 @@
 		)
 		(uuid "9f632a80-1a02-40ef-b03f-017beade8fd1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.6466 106.68 0)
+			(at 287.5256 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6418,7 +6481,7 @@
 			)
 		)
 	)
-	(global_label "YOKE GREEN"
+	(global_label "BASE GREEN"
 		(shape input)
 		(at 273.05 104.14 0)
 		(fields_autoplaced yes)
@@ -6430,7 +6493,7 @@
 		)
 		(uuid "b18bd760-5619-4952-aea4-6354bca8a236")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 288.0094 104.14 0)
+			(at 287.8884 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6462,7 +6525,7 @@
 			)
 		)
 	)
-	(global_label "YOKE BLACK"
+	(global_label "BASE BLACK"
 		(shape input)
 		(at 273.05 111.76 0)
 		(fields_autoplaced yes)
@@ -6474,7 +6537,7 @@
 		)
 		(uuid "e2c455e0-0e8e-49f9-9bd4-c1bf400de7d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 287.7676 111.76 0)
+			(at 287.6466 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8282,7 +8345,7 @@
 				)
 			)
 		)
-		(property "Value" "YOKE"
+		(property "Value" "BASE"
 			(at 271.145 102.87 0)
 			(effects
 				(font
@@ -10190,17 +10253,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_NPN_BCE")
+		(lib_name "NPN_1")
+		(lib_id "Simulation_SPICE:NPN")
 		(at 99.06 58.42 0)
-		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e1fcb244-b7ec-4b35-8009-134c11ae1c18")
+		(fields_autoplaced yes)
+		(uuid "e07285b7-b87f-4b58-adaf-d0186e01d8bc")
 		(property "Reference" "Q101"
-			(at 104.14 59.055 0)
+			(at 104.14 57.1499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10209,7 +10273,7 @@
 			)
 		)
 		(property "Value" "2N5830"
-			(at 104.14 56.515 0)
+			(at 104.14 59.6899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10218,7 +10282,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 60.96 0)
+			(at 162.56 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10226,7 +10290,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
+			(at 162.56 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
 			(at 99.06 58.42 0)
 			(effects
 				(font
@@ -10235,25 +10308,44 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Sim.Device" "NPN"
 			(at 99.06 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "3c26d2c7-1ee5-4462-bd56-97a300d6ef75")
+		(property "Sim.Type" "GUMMELPOON"
+			(at 99.06 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
-		(pin "2"
-			(uuid "64258fd9-eb91-4a25-8927-6e2de65ef898")
+		(property "Sim.Pins" "1=C 2=B 3=E"
+			(at 99.06 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "3"
-			(uuid "0fb218c0-48f0-4493-8e7f-8d7aeffe21c7")
+			(uuid "59d16c43-b0f3-477a-885a-871b3529869f")
+		)
+		(pin "2"
+			(uuid "a9d7541c-9013-497f-936f-ac6e676f4a5d")
+		)
+		(pin "1"
+			(uuid "035ffdc6-0990-4b19-81c3-2f62fb4dcd86")
 		)
 		(instances
-			(project "VT100"
+			(project ""
 				(path "/0e8cca70-136d-4917-ad2f-f53dfb55513c"
 					(reference "Q101")
 					(unit 1)
